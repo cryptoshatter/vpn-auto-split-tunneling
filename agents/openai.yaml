@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vpn-auto-split-tunneling"
+  short_description: "在 Mac 上结合 Anycast 和系统 PAC 配置国内直连、海外代理并验证出口"
+  default_prompt: "使用 $vpn-auto-split-tunneling 检查这台 Mac 的 Anycast 自动分流，验证国内直连和海外代理。"
